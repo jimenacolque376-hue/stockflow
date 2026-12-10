@@ -1,6 +1,6 @@
 # StockFlow · Gestión de pañol e inventario
 
-![CI](https://github.com/TU-USUARIO/stockflow/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/jimenacolque376-hue/stockflow/actions/workflows/ci.yml/badge.svg)
 
 > 🇬🇧 *Inventory and tool-room management app: materials, stock movements, delivery notes and low-stock alerts. Built with Node.js, TypeScript, React, PostgreSQL and Docker.*
 
@@ -43,7 +43,7 @@ En un pañol, el stock se suele controlar con planillas que se desactualizan: lo
 Requisito: [Docker](https://docs.docker.com/get-docker/).
 
 ```bash
-git clone https://github.com/TU-USUARIO/stockflow.git
+git clone https://github.com/jimenacolque376-hue/stockflow.git
 cd stockflow
 cp .env.example .env
 docker compose up --build
@@ -68,13 +68,13 @@ cd backend && npm test
 
 ## API
 
-| Método | Ruta                | Descripción                                 |
-|--------|---------------------|---------------------------------------------|
-| GET    | `/api/health`       | Estado del servicio                          |
-| GET    | `/api/materiales`   | Materiales con stock actual y alerta         |
-| POST   | `/api/materiales`   | Alta de material                             |
+| Método | Ruta                | Descripción                                    |
+|--------|---------------------|------------------------------------------------|
+| GET    | `/api/health`       | Estado del servicio                            |
+| GET    | `/api/materiales`   | Materiales con stock actual y alerta           |
+| POST   | `/api/materiales`   | Alta de material                               |
 | GET    | `/api/movimientos`  | Últimos movimientos (`?material_id=` opcional) |
-| POST   | `/api/movimientos`  | Registrar ingreso o egreso                   |
+| POST   | `/api/movimientos`  | Registrar ingreso o egreso                     |
 
 ## Stack
 
